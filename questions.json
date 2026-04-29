@@ -1,0 +1,192 @@
+{
+  "sets": [
+    {
+      "id": 1,
+      "name": "Set 1: Volcanoes",
+      "description": "Magma, lava, vents, ash, and eruption clues.",
+      "questions": [
+        {
+          "diagram": "volcano",
+          "question": "What is magma called after it reaches Earth's surface?",
+          "options": ["Lava", "Ash", "Sediment", "Fault rock"],
+          "answer": 0,
+          "feedbackCorrect": "Correct. Magma becomes lava once it erupts onto the surface.",
+          "feedbackWrong": "Not quite. Magma that reaches the surface is called lava."
+        },
+        {
+          "diagram": "volcano",
+          "question": "Which part of the diagram shows the main path magma follows upward?",
+          "options": ["Ash cloud", "Main vent", "Mountain slope", "Crater rim"],
+          "answer": 1,
+          "feedbackCorrect": "Correct. The main vent is the pipe-like path magma uses to rise.",
+          "feedbackWrong": "Look for the central pathway. That feature is the main vent."
+        },
+        {
+          "diagram": "plateBoundary",
+          "question": "Many volcanoes form where tectonic plates do what?",
+          "options": ["Stay perfectly still", "Interact at boundaries", "Turn into fossils", "Become air"],
+          "answer": 1,
+          "feedbackCorrect": "Correct. Volcanoes often form where plates collide, separate, or slide.",
+          "feedbackWrong": "Volcanoes are strongly connected to plate boundaries."
+        },
+        {
+          "diagram": "volcano",
+          "question": "Which material can erupt from a volcano during an explosive eruption?",
+          "options": ["Only rainwater", "Ash and gases", "Only soil", "Only ice"],
+          "answer": 1,
+          "feedbackCorrect": "Correct. Explosive eruptions can release ash, gases, and rock fragments.",
+          "feedbackWrong": "Explosive eruptions often send ash and gases into the air."
+        },
+        {
+          "diagram": "volcano",
+          "question": "What is the large underground pool of melted rock called?",
+          "options": ["Magma chamber", "Epicenter", "Sediment bed", "Weathering zone"],
+          "answer": 0,
+          "feedbackCorrect": "Correct. The magma chamber stores melted rock below the volcano.",
+          "feedbackWrong": "The underground pool of melted rock is the magma chamber."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Set 2: Rocks",
+      "description": "Rock types, rock cycle processes, and evidence.",
+      "questions": [
+        {
+          "diagram": "rocks",
+          "question": "Which rock type forms when melted rock cools and hardens?",
+          "options": ["Sedimentary", "Metamorphic", "Igneous", "Fossil"],
+          "answer": 2,
+          "feedbackCorrect": "Correct. Igneous rock forms from cooled magma or lava.",
+          "feedbackWrong": "Melted rock that cools and hardens becomes igneous rock."
+        },
+        {
+          "diagram": "rocks",
+          "question": "Which process breaks rock into smaller pieces?",
+          "options": ["Weathering", "Melting", "Crystallizing", "Magnetizing"],
+          "answer": 0,
+          "feedbackCorrect": "Correct. Weathering breaks rock into smaller sediments.",
+          "feedbackWrong": "The process that breaks rocks apart is weathering."
+        },
+        {
+          "diagram": "rocks",
+          "question": "Sedimentary rock often forms from sediments that are...",
+          "options": ["Compacted and cemented", "Burned into gas", "Turned into clouds", "Frozen in the core"],
+          "answer": 0,
+          "feedbackCorrect": "Correct. Sediments become sedimentary rock by compaction and cementation.",
+          "feedbackWrong": "Sedimentary rocks form when sediments are compacted and cemented."
+        },
+        {
+          "diagram": "rocks",
+          "question": "Which rock type can form when heat and pressure change existing rock?",
+          "options": ["Metamorphic", "Sediment", "Lava", "Soil only"],
+          "answer": 0,
+          "feedbackCorrect": "Correct. Heat and pressure can create metamorphic rock.",
+          "feedbackWrong": "Heat and pressure change rock into metamorphic rock."
+        },
+        {
+          "diagram": "rocks",
+          "question": "Fossils are most often found in which rock type?",
+          "options": ["Sedimentary", "Igneous", "Magma", "Lava glass"],
+          "answer": 0,
+          "feedbackCorrect": "Correct. Fossils are most common in sedimentary rock layers.",
+          "feedbackWrong": "Fossils are usually preserved in sedimentary rock."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Set 3: Earthquakes",
+      "description": "Faults, focus, epicenter, and seismic waves.",
+      "questions": [
+        {
+          "diagram": "earthquake",
+          "question": "What causes most earthquakes?",
+          "options": ["Clouds rubbing together", "Sudden movement along faults", "Ocean tides only", "Plants growing roots"],
+          "answer": 1,
+          "feedbackCorrect": "Correct. Most earthquakes happen when rocks suddenly move along faults.",
+          "feedbackWrong": "Most earthquakes are caused by sudden movement along faults."
+        },
+        {
+          "diagram": "earthquake",
+          "question": "What is the focus of an earthquake?",
+          "options": ["The point underground where it starts", "A type of lava", "A mountain peak", "The edge of a river"],
+          "answer": 0,
+          "feedbackCorrect": "Correct. The focus is the underground starting point.",
+          "feedbackWrong": "The focus is the point underground where the earthquake begins."
+        },
+        {
+          "diagram": "earthquake",
+          "question": "What carries earthquake energy away from the focus?",
+          "options": ["Seismic waves", "Rain drops", "Tree roots", "Moonlight"],
+          "answer": 0,
+          "feedbackCorrect": "Correct. Seismic waves carry earthquake energy through Earth.",
+          "feedbackWrong": "Earthquake energy travels as seismic waves."
+        },
+        {
+          "diagram": "earthquake",
+          "question": "Which instrument is used to record earthquake waves?",
+          "options": ["Thermometer", "Seismograph", "Barometer", "Compass only"],
+          "answer": 1,
+          "feedbackCorrect": "Correct. A seismograph records earthquake waves.",
+          "feedbackWrong": "The instrument that records earthquake waves is a seismograph."
+        },
+        {
+          "diagram": "earthquake",
+          "question": "Where is the epicenter located?",
+          "options": ["Directly above the focus on the surface", "Inside the magma chamber", "At the center of the Sun", "Under every mountain"],
+          "answer": 0,
+          "feedbackCorrect": "Correct. The epicenter is on Earth's surface above the focus.",
+          "feedbackWrong": "The epicenter is the surface point directly above the focus."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Set 4: Test Diagram",
+      "description": "Read a labeled diagram like a science test.",
+      "questions": [
+        {
+          "diagram": "testSet4",
+          "question": "In the diagram, which letter points to the ash cloud?",
+          "options": ["A", "B", "C", "D"],
+          "answer": 0,
+          "feedbackCorrect": "Correct. Letter A points to the cloud above the eruption.",
+          "feedbackWrong": "Check the label near the cloud above the eruption. That is A."
+        },
+        {
+          "diagram": "testSet4",
+          "question": "Which letter points to the left tectonic plate?",
+          "options": ["A", "B", "C", "D"],
+          "answer": 1,
+          "feedbackCorrect": "Correct. Letter B points to the left plate.",
+          "feedbackWrong": "The left slab of crust is labeled B."
+        },
+        {
+          "diagram": "testSet4",
+          "question": "Which letter points to the right tectonic plate?",
+          "options": ["A", "B", "C", "D"],
+          "answer": 2,
+          "feedbackCorrect": "Correct. Letter C points to the right plate.",
+          "feedbackWrong": "The right slab of crust is labeled C."
+        },
+        {
+          "diagram": "testSet4",
+          "question": "Which letter points to the earthquake focus?",
+          "options": ["A", "B", "C", "D"],
+          "answer": 3,
+          "feedbackCorrect": "Correct. Letter D points to the underground focus.",
+          "feedbackWrong": "The small red point underground is the focus, labeled D."
+        },
+        {
+          "diagram": "testSet4",
+          "question": "What does the red material rising between the plates represent?",
+          "options": ["Magma", "Fossils", "Topsoil", "Groundwater"],
+          "answer": 0,
+          "feedbackCorrect": "Correct. The red material represents magma rising toward the surface.",
+          "feedbackWrong": "The red rising material is magma."
+        }
+      ]
+    }
+  ]
+}

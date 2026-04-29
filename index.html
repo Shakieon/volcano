@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Earth Changes Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section id="start" class="screen start-screen">
+      <div class="brand-row" aria-hidden="true">
+        <span>Volcanoes</span>
+        <span>Rocks</span>
+        <span>Earthquakes</span>
+      </div>
+      <h1>Earth Changes Challenge</h1>
+      <p>Choose a set, study the diagram, and answer like it is test day.</p>
+      <div id="setList" class="set-list" aria-label="Question sets"></div>
+      <div class="start-actions">
+        <button id="soundToggle" class="secondary" type="button" aria-pressed="true">Sound On</button>
+        <button id="startButton" type="button" disabled>Loading...</button>
+      </div>
+      <p id="loadStatus" class="status">Loading question sets...</p>
+    </section>
+
+    <section id="game" class="screen game-screen" hidden>
+      <header class="hud">
+        <div>
+          <span class="label">Set</span>
+          <strong id="setName">-</strong>
+        </div>
+        <div>
+          <span class="label">Question</span>
+          <strong><span id="qnum">1</span>/<span id="total">0</span></strong>
+        </div>
+        <div>
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+      </header>
+
+      <div id="diagram" class="diagram" aria-label="Question diagram"></div>
+      <div id="question" class="question"></div>
+      <div id="options" class="options"></div>
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+
+      <footer class="game-actions">
+        <button id="backButton" class="secondary" type="button">Sets</button>
+        <button id="nextButton" type="button" disabled>Next</button>
+      </footer>
+    </section>
+
+    <section id="results" class="screen results-screen" hidden>
+      <h2>Challenge Complete</h2>
+      <p id="finalScore"></p>
+      <div id="resultMessage" class="result-message"></div>
+      <button id="playAgainButton" type="button">Play Again</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
